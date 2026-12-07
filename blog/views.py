@@ -22,7 +22,6 @@ def index(request: HttpRequest) -> HttpResponse:
         request,
         "blog/index.html",
         {
-            "page_obj": page_obj,
             "post_list": page_obj.object_list,
             "posts": page_obj.object_list,
         },
